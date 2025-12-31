@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+
+
+    <script>
+        // const fan = (callback) => {
+        //     console.log("function 1");
+        //     callback()   //fun2()
+            
+        // }
+
+
+
+        // const light = () => {
+        //      console.log("function 2");
+        // }
+
+
+
+        // fan(light)
+
+
+
+
+
+        const first = () => {
+            console.log("step1");
+            
+            
+        }
+        
+
+
+        const second = (callback) =>{
+            console.log("step2");
+            callback()
+        }
+
+
+
+        second(first)
+        
+        
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+Array mehtod
+-----------
+pop()
+push()
+shift()
+unshift()
+
+
+
+map()
+forEach()
+find()
+filter()
